@@ -1,13 +1,30 @@
-# Pretty Smart
+<p align="center">
+  <img src="assets/prettysmart-banner.svg" width="640" alt="PrettySmart">
+</p>
 
-A collection of open source tools for the [5th layer of the cake](https://blogs.nvidia.com/blog/ai-5-layer-cake).
+Two developer tools for working with agents. Both are in beta.
 
-Work more safely and predictably with agents.
+- **awman** runs code agents you already use, such as Claude Code, Codex or OpenCode, as multi-agent workflows.
+- **aw** is an agent harness you assemble from swappable parts, for building an agent of your own.
 
-## Tools for improved human-agent cooperation
+## <img src="assets/awman-favicon.svg" width="28" height="28" align="absmiddle" alt=""> awman - agent workflow manager
 
-[awman](https://github.com/prettysmartdev/awman) makes you the captain of a team of agents right from your terminal, always containerized.
+A workspace and orchestrator for multi-agent workflows, installed as a single Rust binary.
 
-[ane](https://github.com/prettysmartdev/ane) helps humans and agents discover, explore, and edit source code more efficiently from the terminal.
+Give it a task and a leader agent designs a workflow for it, or define the steps yourself. awman validates the workflow, then runs each agent in a container or microVM with your workspace mounted. Steps can use different agents or models for implementation, review and verification, share context with each other, run tests, open a PR and wait for CI.
 
-[aspec](https://github.com/prettysmartdev/aspec) helps you and your agents share context via structured specs to achieve more predictable results.
+Use it from the CLI, the TUI or the API, on your laptop, server, cluster or homelab.
+
+[Repository](https://github.com/prettysmartdev/awman) · [prettysmart.dev/awman](https://prettysmart.dev/awman)
+
+## <img src="assets/aw-favicon.svg" width="28" height="28" align="absmiddle" alt=""> aw - hot-swappable agent harness
+
+An agent harness (agent-wasm) built on WebAssembly (WASI 0.3). Each part, such as the agent loop, model client, tools and context builder, is an individually sandboxed component you can reorder, stack or replace, even mid-session.
+
+No component gets file access, network access, env vars or processes unless you grant it. To make an agent that does something unusual, such as calling one internal API or using a model nothing else supports, you write or swap one small component and keep the rest.
+
+[Repository](https://github.com/prettysmartdev/aw) · [prettysmart.dev/agent-wasm](https://prettysmart.dev/agent-wasm)
+
+## More
+
+[prettysmart.dev](https://prettysmart.dev) · [Blog](https://blog.cohix.network)
