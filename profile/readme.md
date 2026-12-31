@@ -2,10 +2,10 @@
   <img src="assets/prettysmart-banner.svg" width="640" alt="PrettySmart">
 </p>
 
-Two developer tools for working with agents. Both are in beta.
+Open source tools for responsible AI maximalists looking to get the most out of their agents.
 
 - **awman** runs code agents you already use, such as Claude Code, Codex or OpenCode, as multi-agent workflows.
-- **aw** is an agent harness you assemble from swappable parts, for building an agent of your own.
+- **aw** is an agent harness you assemble from hot-swappable parts, for building an agent of your own.
 
 ## <img src="assets/awman-favicon.svg" width="28" height="28" align="absmiddle" alt=""> awman - agent workflow manager
 
