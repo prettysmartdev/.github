@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="assets/prettysmart-banner.svg" width="640" alt="PrettySmart">
-</p>
+<img src="assets/prettysmart-banner.svg" width="640" alt="PrettySmart">
 
 Open source tools for responsible AI maximalists looking to get the most out of their agents.
 
